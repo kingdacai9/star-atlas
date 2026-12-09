@@ -1,0 +1,16 @@
+Dual License Notice (Code & Content Separation)
+Copyright (c) 2026 金大材的开源人生 · Designed by Nico
+
+本开源仓库采用「代码与内容分离」的双重许可架构（与「金大材的开源人生」开源体系规范一致）：
+
+1. 程序代码（Code）
+   - 适用范围：前端 HTML/CSS 样式骨架、双主题切换脚本与内联 SVG 数学绘图渲染代码。
+   - 许可协议：MIT License，详见根目录 `LICENSE-CODE` 文件。
+
+2. 方法论与内容（Content & Methodology）
+   - 适用范围：`SKILL.md` 对话咨询逻辑、7 大本命盘模块与 6 章全场景合盘框架、12:00 默认盘与月亮跨座防呆规范、参考手册（`references/`）、报告结构设计及说明文案。
+   - 许可协议：专属内容使用许可，详见根目录 `LICENSE-CONTENT` 文件。
+   - 核心原则：对个人用户永久免费开放；未经书面许可，不得公开改编、换皮发布、用于商业引流或任何形式的收费交付。
+
+3. 品牌与标识（Trademarks & Branding）
+   - 「金大材」「金大材的开源人生」「Nico」「Designed by Nico」等品牌名称、个人标识及专属金句组合不在开放许可范围内，保留全部权利。
